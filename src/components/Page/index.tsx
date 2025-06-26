@@ -38,7 +38,7 @@ const Page: React.FC = () => {
 
 
   useEffect(() => {
-    // Simula atribuição de valores se não existirem
+    // If values do not exist for real, simulate them...
     if (!Cookies.get('user-id')) {
       setUserCookies(generateUUID(), generateUUID());
     }
@@ -90,15 +90,15 @@ const Page: React.FC = () => {
 
 
 
-  const parseCookies = (): Record<string, string> => {
-    return document.cookie
-      .split('; ')
-      .map(cookie => cookie.split('='))
-      .reduce((acc: Record<string, string>, [key, value]) => {
-        acc[key] = value;
-        return acc;
-      }, {});
-  };
+  // const parseCookies = (): Record<string, string> => {
+  //   return document.cookie
+  //     .split('; ')
+  //     .map(cookie => cookie.split('='))
+  //     .reduce((acc: Record<string, string>, [key, value]) => {
+  //       acc[key] = value;
+  //       return acc;
+  //     }, {});
+  // };
 
   const resetForm = () => {
     setFormData({
@@ -186,7 +186,7 @@ const Page: React.FC = () => {
       <form noValidate>
         <div>
           <label>
-            Username: <input
+            Name: <input
               type="text"
               name="username"
               value={formData.username}
@@ -213,7 +213,7 @@ const Page: React.FC = () => {
               onChange={handleInputChange} />
           </label>
         </div>
-        <div>
+        <div style={{ color: 'black' }}>
           <label>
             Country: <select
               name="country"

@@ -24,8 +24,6 @@ function App() {
             <Route index element={<MemoizedHome />}></Route>
             <Route path="/pages" element={<MemoizedPipe />}></Route>
 
-
-
           </Routes>
         </BrowserRouter>
     </ClickLoggerProvider>

@@ -17,7 +17,7 @@ export const ClickLoggerProvider: React.FC<{ children: React.ReactNode }> = ({ c
       cookieData: parseCookies()
     };
 
-    axios.post('http://192.168.0.18:9757/api/v2/click', event)
+    axios.post('http://192.168.0.9:9757/api/v2/click', event)
       .then(() => console.log('Click event sent', event))
       .catch(err => console.error('Error sending click event', err));
   };

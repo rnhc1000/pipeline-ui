@@ -13,24 +13,25 @@ header nav#navbar {
     padding: 0 1rem;
     justify-content: space-between;
     align-items: center;
-    background-color: rgba(3, 107, 243, 0.1);
+    background-color: rgba(252, 252, 252, 0.1);
     box-shadow: 0 2px 3px rgba(3, 107, 243, 0.911);
     margin: 0 auto;
 }
 
 
-header nav#navbar .nav-main {
+header nav#navbar .nav-master {
     font-size: 1.0rem;
     color: var(#FFF);
 }
 
-header nav#navbar .nav-brand {
+header nav#navbar .nav-branding {
     display: flex;
+    justify-content: left;
     align-items: center;
     gap: 1rem;
 }
 
-header nav#navbar .nav-brand h1 {
+header nav#navbar .nav-branding h1 {
     font-size: 1.5rem;
     font-weight: 300;
 }
@@ -38,18 +39,30 @@ header nav#navbar .nav-brand h1 {
 
 header nav#navbar ul.nav-list {
     display: flex;
+    flex-direction: row;
+    margin-left: 40rem;
+    justify-content: space-around;
     align-items: center;
     list-style: none;
-    gap: 5rem;
+    /* gap: 5rem; */
 }
 
 header nav#navbar ul.nav-list li {
-        height: 3rem;
+    height: 3rem;
     width: 3rem;
     color: var(--text-linen);
     font-size: 1.5rem;
     text-decoration: none;
+}
 
+.livy{
+    margin-top: 1rem;
+    height: 16px;
+    width: 48px;  
+}
+
+.home {
+   margin-top: 1rem; 
 }
 
 header nav#navbar ul.nav-list li:hover {
@@ -60,12 +73,12 @@ header nav#navbar ul.nav-list li:hover {
 }
 
 
-header nav#navbar .nav-brand img {
+header nav#navbar .nav-branding img {
     width: 3rem;
     height: 3rem;
 }
 
-header nav#navbar .nav-brand img:hover {
+header nav#navbar .nav-branding img:hover {
     width: 64px;
     height: 64px;
 }
@@ -77,23 +90,23 @@ header nav#navbar .nav-brand img:hover {
     }
 
 
-    header nav#navbar .nav-brand {
+    header nav#navbar .nav-branding {
         display: flex;
         align-items: center;
         gap: 0.25rem;
     }
 
-    header nav#navbar .nav-brand h1 {
+    header nav#navbar .nav-branding h1 {
         font-size: 0.75rem;
         font-weight: 400;
     }
 
-    header nav#navbar .nav-brand img {
+    header nav#navbar .nav-branding img {
         width: 24px;
         height: 24px;
     }
 
-    header nav#navbar .nav-brand img:hover {
+    header nav#navbar .nav-branding img:hover {
         width: 48px;
         height: 48px;
     }
@@ -103,24 +116,24 @@ header nav#navbar .nav-brand img:hover {
 @media screen and (max-width: 768px) {
 
 
-    header nav#navbar .nav-brand {
+    header nav#navbar .nav-branding {
         display: flex;
         align-items: center;
         justify-content: space-between;
         gap: 0.10rem;
     }
 
-    header nav#navbar .nav-brand h1 {
+    header nav#navbar .nav-branding h1 {
         font-size: 1rem;
         font-weight: 400;
     }
 
-    header nav#navbar .nav-brand img {
+    header nav#navbar .nav-branding img {
         width: 48px;
         height: 48px;
     }
 
-    header nav#navbar .nav-brand img:hover {
+    header nav#navbar .nav-branding img:hover {
         width: 64px;
         height: 64px;
     }
