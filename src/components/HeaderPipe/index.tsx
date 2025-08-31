@@ -1,12 +1,13 @@
 import './styles.css';
 import db from '../../assets/svg/minio-1.svg';
-import homeLogo from '../../assets/svg/house-check.svg';
+// import homeLogo from '../../assets/svg/house-check.svg';
 import history from '../../assets/svg/apache_kafka-icon.svg';
 import spark from '../../assets/svg/apache_spark-ar21~bgwhite.svg';
 import portainer from '../../assets/svg/docker-svgrepo-com.svg';
 import livy from '../../assets/svg/logo.png';
 import k8s from '../../assets/svg/kubernetes.svg';
-
+import spring from '../../assets/svg/spring.svg';
+import java from '../../assets/svg/java.svg';
 
 import { Link } from 'react-router-dom';
 
@@ -19,8 +20,17 @@ export default function HeaderPipe() {
 
                 <ul className="nav-list">
 
-                    <li className="home">
+
+                    {/* <li className="home">
                         <Link to='/'><img data-toggle="tooltip" data-placement="top" data-animation="" title="Home" src={homeLogo} alt="Logo" /></Link>
+                    </li> */}
+
+                    <li>
+                        <Link to='/'><img data-toggle="tooltip" data-placement="top" data-animation="" alt="Java" title="Kafka" src={java} /></Link>
+                    </li>
+
+                    <li>
+                        <Link to='http://192.168.0.9:9757/swagger-ui/index.html' target="_blank"><img data-toggle="tooltip" data-placement="top" data-animation="" alt="Spring" title="Spring" src={spring} /></Link>
                     </li>
 
                     <li>

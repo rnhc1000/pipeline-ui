@@ -215,16 +215,13 @@ const Page: React.FC = () => {
         </div>
         <div style={{ color: 'black' }}>
           <label>
-            Country: <select
-              name="country"
-              value={formData.country}
-              onChange={handleInputChange}
-            >
+            Country: <select name="country" value={formData.country} onChange={handleInputChange}>
               <option value="">Select Country</option>
               <option value="US">United States</option>
               <option value="DE">Germany</option>
               <option value="BR">Brazil</option>
               <option value="IN">India</option>
+              <option value="UK">United Kingdom</option>
             </select>
           </label>
           {errors.country && <div style={{ color: 'red' }}>{errors.country}</div>}

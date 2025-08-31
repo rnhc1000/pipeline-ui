@@ -13,7 +13,7 @@ export default function Welcome() {
 
                 <div>
                     <Link to="/pages">
-                        <h2 className="underlineHover">Start Pipelining!</h2>
+                        <h2 className="underlineHover">Pipeline it!!</h2>
                     </Link>
                 </div>
             </div>
